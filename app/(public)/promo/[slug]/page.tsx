@@ -30,7 +30,7 @@ export async function generateMetadata({
   const description =
     promo.subtitle ||
     promo.description ||
-    `Promo XL Home 100 Mbps area ${site.area}.`;
+    `Promo XL Home hingga 1 Gbps area ${site.area}.`;
 
   return {
     title,
@@ -62,7 +62,7 @@ export default async function PromoDetailPage({
     "@type": "Service",
     name: promo.title,
     description: promo.description || promo.subtitle || promo.title,
-    serviceType: `Internet rumah ${promo.speed_text ?? "100 Mbps"}`,
+    serviceType: `Internet rumah ${promo.speed_text ?? "Up To 1 Gbps"}`,
     areaServed: site.area,
     provider: {
       "@type": "LocalBusiness",

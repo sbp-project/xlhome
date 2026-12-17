@@ -16,10 +16,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "XL Home Grobogan - WiFi Tanpa Kabel 100 Mbps",
+    default: "XL Home Grobogan - WiFi Tanpa Kabel Up To 1 Gbps",
     template: "%s",
   },
-  description: `Pasang WiFi tanpa kabel XL Home 100 Mbps di ${site.area}. Cek jangkauan gratis via WhatsApp.`,
+  description: `Pasang WiFi tanpa kabel XL Home hingga 1 Gbps di ${site.area}. Cek jangkauan gratis via WhatsApp.`,
   applicationName: site.name,
   robots: { index: true, follow: true },
 };

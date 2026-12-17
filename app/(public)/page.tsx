@@ -11,7 +11,7 @@ export const revalidate = 300;
 const BASE = site.url.replace(/\/$/, "");
 
 export const metadata: Metadata = {
-  title: "XL Home Grobogan - WiFi Tanpa Kabel 100 Mbps",
+  title: "XL Home Grobogan - WiFi Tanpa Kabel Up To 1 Gbps",
   description:
     "Pasang WiFi rumah tanpa kabel XL Home hingga 1 Gbps di Kabupaten Grobogan. Cek jangkauan gratis area Purwodadi, Gubug, Godong, Wirosari dan sekitarnya.",
   alternates: { canonical: "/" },
@@ -35,7 +35,7 @@ const keunggulan = [
     ),
   },
   {
-    title: "Kecepatan 100 Mbps",
+    title: "Kecepatan Up To 1 Gbps",
     desc: "Streaming, kerja remote, dan kelas online lancar.",
     icon: <path d="M4 12a8 8 0 0 1 16 0M8 12a4 4 0 0 1 8 0M12 16h.01" />,
   },
@@ -106,7 +106,7 @@ export default async function HomePage() {
             Area {site.area}
           </p>
           <h1 className="text-3xl font-bold leading-tight text-[#0054A6] sm:text-4xl">
-            WiFi Tanpa Kabel 100 Mbps untuk Warga Kabupaten Grobogan
+            WiFi Tanpa Kabel Up To 1 Gbps untuk Warga Kabupaten Grobogan
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base text-slate-600 sm:text-lg">
             Pasang XL Home tanpa ribet tarik kabel optik. Cocok untuk rumah, kos,

@@ -1,6 +1,6 @@
 export const site = {
   name: "XL Home Grobogan",
-  tagline: "WiFi Tanpa Kabel 100 Mbps",
+  tagline: "WiFi Tanpa Kabel Up To 1 Gbps",
   aeName: "Brian",
   waNumber: process.env.NEXT_PUBLIC_WA_NUMBER ?? "6281958776701",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
@@ -33,6 +33,6 @@ export const site = {
 export function waLink(message?: string) {
   const text =
     message ??
-    `Halo Mas ${site.aeName}, saya mau cek jaringan XL Home 100 Mbps di ${site.area}.`;
+    `Halo Mas ${site.aeName}, saya mau cek jaringan XL Home hingga 1 Gbps di ${site.area}.`;
   return `https://wa.me/${site.waNumber}?text=${encodeURIComponent(text)}`;
 }

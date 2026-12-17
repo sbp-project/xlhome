@@ -15,7 +15,7 @@ create table if not exists promos (
   slug text unique not null,
   subtitle text,
   price_text text not null,
-  speed_text text default '100 Mbps',
+  speed_text text default 'Up To 1 Gbps',
   description text,
   banner_url text,
   valid_until date,
