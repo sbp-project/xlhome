@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -11,16 +12,15 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-100 bg-white/90 backdrop-blur">
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-        <Link href="/" className="flex items-center gap-2">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0070BA] text-sm font-bold text-white">
-            XL
-          </span>
-          <span className="text-sm font-bold leading-tight text-[#0054A6] sm:text-base">
-            XL Home
-            <span className="block text-[10px] font-medium text-slate-500 sm:text-xs">
-              Grobogan
-            </span>
-          </span>
+        <Link href="/" aria-label="XL Home Grobogan - Beranda">
+          <Image
+            src="/logo.png"
+            alt="XL Home Grobogan"
+            width={640}
+            height={199}
+            className="h-7 w-auto sm:h-8"
+            priority
+          />
         </Link>
 
         <div className="flex items-center gap-1 text-sm sm:gap-3">

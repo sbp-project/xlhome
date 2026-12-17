@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import SignOutButton from "@/components/admin/SignOutButton";
 import { isSupabaseConfigured } from "@/lib/supabase/server";
@@ -24,9 +25,13 @@ export default function AdminLayout({
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0070BA] text-sm font-bold text-white">
-              XL
-            </span>
+            <Image
+              src="/logo.png"
+              alt="XL Home Grobogan"
+              width={640}
+              height={199}
+              className="h-6 w-auto"
+            />
             <span className="text-sm font-bold text-[#0054A6]">Panel Admin</span>
           </div>
           <div className="flex items-center gap-3 text-sm">

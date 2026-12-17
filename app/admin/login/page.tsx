@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 
@@ -41,9 +42,14 @@ export default function AdminLoginPage() {
     <div className="flex min-h-screen items-center justify-center bg-slate-50 px-4">
       <div className="w-full max-w-sm rounded-2xl border border-slate-100 bg-white p-8 shadow-sm">
         <div className="mb-6 text-center">
-          <span className="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-[#0070BA] text-sm font-bold text-white">
-            XL
-          </span>
+          <Image
+            src="/logo.png"
+            alt="XL Home Grobogan"
+            width={640}
+            height={199}
+            className="mx-auto h-9 w-auto"
+            priority
+          />
           <h1 className="mt-3 text-lg font-bold text-[#0054A6]">Login Admin</h1>
           <p className="mt-1 text-xs text-slate-500">
             XL Home Grobogan — akses terbatas
