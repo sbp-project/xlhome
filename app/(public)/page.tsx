@@ -13,12 +13,12 @@ const BASE = site.url.replace(/\/$/, "");
 export const metadata: Metadata = {
   title: "XL Home Grobogan - WiFi Tanpa Kabel 100 Mbps",
   description:
-    "Pasang WiFi rumah tanpa kabel XL Home 100 Mbps di Kabupaten Grobogan. Cek jangkauan gratis area Purwodadi, Gubug, Godong, Wirosari dan sekitarnya.",
+    "Pasang WiFi rumah tanpa kabel XL Home hingga 1 Gbps di Kabupaten Grobogan. Cek jangkauan gratis area Purwodadi, Gubug, Godong, Wirosari dan sekitarnya.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "XL Home Grobogan - WiFi Tanpa Kabel 100 Mbps",
+    title: "XL Home Grobogan - WiFi Tanpa Kabel Up To 1 Gbps",
     description:
-      "Internet rumah 100 Mbps tanpa kabel optik untuk warga Kabupaten Grobogan. Cek jangkauan gratis via WhatsApp.",
+      "Internet rumah hingga 1 Gbps tanpa kabel optik untuk warga Kabupaten Grobogan. Cek jangkauan gratis via WhatsApp.",
     url: BASE,
     siteName: site.name,
     locale: "id_ID",
@@ -62,11 +62,11 @@ const faq = [
   },
   {
     q: "Apa saja syarat pendaftarannya?",
-    a: "Fotokopi KTP/KK, lokasi dalam area jangkauan, dan stok perangkat tersedia.",
+    a: "Fotokopi KTP/KK, foto rumah, foto meteran listrik, dan lokasi dalam area jangkauan.",
   },
   {
     q: "Apakah bisa untuk usaha atau kos?",
-    a: "Bisa. Kecepatan 100 Mbps cukup untuk banyak perangkat sekaligus, cocok untuk rumah, kos, dan tempat usaha.",
+    a: "Bisa. Kecepatan hingga 1 Gbps cukup untuk banyak perangkat sekaligus, cocok untuk rumah, kos, dan tempat usaha.",
   },
 ];
 
@@ -232,8 +232,7 @@ export default async function HomePage() {
             ))}
           </ol>
           <p className="mt-3 rounded-xl bg-slate-50 p-3 text-sm text-slate-600">
-            <span className="font-semibold text-[#0070BA]">Syarat:</span> KTP/KK,
-            lokasi dalam area jangkauan, dan stok perangkat tersedia.
+            <span className="font-semibold text-[#0070BA]">Syarat:</span> KTP/KK, foto rumah, foto meteran listrik, dan lokasi dalam area jangkauan.</span>
           </p>
         </section>
 
