@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Tipografi konten artikel yang dihasilkan dari Markdown/HTML */
+.prose-xlm h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0054a6;
+  margin: 1.5rem 0 0.6rem;
+}
+
+.prose-xlm h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0070ba;
+  margin: 1.2rem 0 0.5rem;
+}
+
+.prose-xlm p {
+  margin: 0.75rem 0;
+}
+
+.prose-xlm ul,
+.prose-xlm ol {
+  margin: 0.75rem 0 0.75rem 1.25rem;
+  padding-left: 1rem;
+}
+
+.prose-xlm ul {
+  list-style: disc;
+}
+
+.prose-xlm ol {
+  list-style: decimal;
+}
+
+.prose-xlm li {
+  margin: 0.3rem 0;
+}
+
+.prose-xlm a {
+  color: #0070ba;
+  text-decoration: underline;
+}
+
+.prose-xlm strong {
+  color: #0f172a;
+}
