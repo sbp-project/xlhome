@@ -4,7 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getPromoBySlug, getPromos } from "@/lib/data";
 import { site, waLink } from "@/lib/site";
-import { formatDateID } from "@/lib/format";
+import { formatDateID, idrDigits } from "@/lib/format";
 import CtaWhatsApp from "@/components/CtaWhatsApp";
 import JsonLd from "@/components/JsonLd";
 
@@ -71,7 +71,7 @@ export default async function PromoDetailPage({
     },
     offers: {
       "@type": "Offer",
-      price: promo.price_text,
+      price: idrDigits(promo.price_text) || undefined,
       priceCurrency: "IDR",
       availability: "https://schema.org/InStock",
       url: `${BASE}/promo/${promo.slug}`,

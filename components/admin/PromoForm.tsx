@@ -6,6 +6,8 @@ import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 import { slugify } from "@/lib/slug";
 import { uploadToMedia } from "@/lib/upload";
+import { revalidatePaths } from "@/lib/revalidate";
+import { formatIDR } from "@/lib/format";
 import type { Promo } from "@/lib/types";
 
 type Props = { id?: string };
@@ -134,6 +136,7 @@ export default function PromoForm({ id }: Props) {
       setError(error.message);
       return;
     }
+    await revalidatePaths(["/", "/promo", `/promo/${payload.slug}`]);
     router.push("/admin/promo");
     router.refresh();
   }
@@ -206,14 +209,21 @@ export default function PromoForm({ id }: Props) {
 
         <div>
           <label className="mb-1 block text-sm font-medium text-slate-700">
-            Harga (teks)
+            Harga (format Rupiah otomatis)
           </label>
           <input
             required
             value={form.price_text}
             onChange={(e) => update("price_text", e.target.value)}
+            onBlur={(e) => {
+              const raw = e.target.value.trim();
+              // Bila hanya berisi angka, otomatis diformat ke Rupiah (mis. 200000 -> Rp 200.000)
+              if (raw && /\d/.test(raw) && !/[a-zA-Z]/.test(raw)) {
+                update("price_text", formatIDR(raw));
+              }
+            }}
             className={inputCls}
-            placeholder="Rp 200.000-an/bulan"
+            placeholder="200000 atau Rp 200.000/bulan"
           />
         </div>
 
@@ -259,6 +269,14 @@ export default function PromoForm({ id }: Props) {
           />
           {uploading && (
             <p className="mt-1 text-xs text-slate-400">Mengunggah...</p>
+          )}
+          {form.banner_url && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={form.banner_url}
+              alt="Pratinjau banner promo"
+              className="mt-3 h-28 w-full rounded-lg border border-slate-200 object-cover"
+            />
           )}
         </div>
 

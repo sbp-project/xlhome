@@ -6,6 +6,7 @@ import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 import { slugify } from "@/lib/slug";
 import { uploadToMedia } from "@/lib/upload";
+import { revalidatePaths } from "@/lib/revalidate";
 import type { Article } from "@/lib/types";
 
 type Props = { id?: string };
@@ -131,6 +132,7 @@ export default function ArticleForm({ id }: Props) {
       setError(error.message);
       return;
     }
+    await revalidatePaths(["/", "/artikel", `/artikel/${payload.slug}`]);
     router.push("/admin/artikel");
     router.refresh();
   }
@@ -234,6 +236,14 @@ export default function ArticleForm({ id }: Props) {
           />
           {uploading && (
             <p className="mt-1 text-xs text-slate-400">Mengunggah...</p>
+          )}
+          {form.thumbnail_url && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={form.thumbnail_url}
+              alt="Pratinjau thumbnail"
+              className="mt-3 h-32 w-full rounded-lg border border-slate-200 object-cover"
+            />
           )}
         </div>
       </div>
