@@ -232,7 +232,7 @@ export default async function HomePage() {
             ))}
           </ol>
           <p className="mt-3 rounded-xl bg-slate-50 p-3 text-sm text-slate-600">
-            <span className="font-semibold text-[#0070BA]">Syarat:</span> KTP/KK, foto rumah, foto meteran listrik, dan lokasi dalam area jangkauan.</span>
+            <span className="font-semibold text-[#0070BA]">Syarat:</span> KTP/KK, foto rumah, foto meteran listrik, dan lokasi dalam area jangkauan.
           </p>
         </section>
 
