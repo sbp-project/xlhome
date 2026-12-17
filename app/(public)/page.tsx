@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { getFeaturedPromos, getLatestArticles } from "@/lib/data";
-import { formatDateID } from "@/lib/format";
+import { formatDateID, formatPrice } from "@/lib/format";
 import CtaWhatsApp from "@/components/CtaWhatsApp";
 import JsonLd from "@/components/JsonLd";
 
@@ -173,7 +173,7 @@ export default async function HomePage() {
                 className="group rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
               >
                 <p className="text-lg font-bold text-[#0054A6]">{promo.title}</p>
-                <p className="mt-1 font-semibold text-[#25D366]">{promo.price_text}</p>
+                <p className="mt-1 font-semibold text-[#25D366]">{formatPrice(promo.price_text)}</p>
                 <p className="mt-2 line-clamp-2 text-sm text-slate-500">
                   {promo.subtitle || promo.description}
                 </p>

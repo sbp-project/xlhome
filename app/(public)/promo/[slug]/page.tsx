@@ -4,7 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getPromoBySlug, getPromos } from "@/lib/data";
 import { site, waLink } from "@/lib/site";
-import { formatDateID, idrDigits } from "@/lib/format";
+import { formatDateID, formatPrice, idrDigits } from "@/lib/format";
 import CtaWhatsApp from "@/components/CtaWhatsApp";
 import JsonLd from "@/components/JsonLd";
 
@@ -107,7 +107,7 @@ export default async function PromoDetailPage({
       <div className="mt-6 flex flex-wrap items-center gap-4 rounded-2xl bg-[#f7fafd] p-5">
         <div>
           <p className="text-xs uppercase tracking-wide text-slate-500">Harga</p>
-          <p className="text-2xl font-bold text-[#25D366]">{promo.price_text}</p>
+          <p className="text-2xl font-bold text-[#25D366]">{formatPrice(promo.price_text)}</p>
         </div>
         {promo.speed_text && (
           <div>

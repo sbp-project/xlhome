@@ -5,7 +5,7 @@ import Link from "next/link";
 import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 import { seedPromos } from "@/lib/seed";
-import { formatDateID } from "@/lib/format";
+import { formatDateID, formatPrice } from "@/lib/format";
 import type { Promo } from "@/lib/types";
 
 export default function AdminPromoPage() {
@@ -90,7 +90,7 @@ export default function AdminPromoPage() {
                       )}
                     </p>
                     <p className="text-xs text-slate-400">
-                      /{promo.slug} · {promo.price_text}
+                      /{promo.slug} · {formatPrice(promo.price_text)}
                     </p>
                     {formatDateID(promo.valid_until) && (
                       <p className="text-xs text-slate-400">

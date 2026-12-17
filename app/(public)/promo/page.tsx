@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getPromos } from "@/lib/data";
 import { site } from "@/lib/site";
-import { formatDateID } from "@/lib/format";
+import { formatDateID, formatPrice } from "@/lib/format";
 import CtaWhatsApp from "@/components/CtaWhatsApp";
 
 export const revalidate = 300;
@@ -49,7 +49,7 @@ export default async function PromoListPage() {
               </span>
             )}
             <h2 className="text-lg font-bold text-[#0054A6]">{promo.title}</h2>
-            <p className="mt-1 font-semibold text-[#25D366]">{promo.price_text}</p>
+            <p className="mt-1 font-semibold text-[#25D366]">{formatPrice(promo.price_text)}</p>
             {promo.speed_text && (
               <p className="text-sm text-slate-500">{promo.speed_text}</p>
             )}
