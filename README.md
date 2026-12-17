@@ -155,3 +155,4 @@ supabase_schema.sql             # Skema DB + RLS + storage
 - Data publik dibaca memakai klien anon tanpa cookie agar halaman bisa di-cache/ISR
   (`export const revalidate = 300`).
 # xlhome
+# xlhome
