@@ -8,14 +8,14 @@ import CtaWhatsApp from "@/components/CtaWhatsApp";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Promo XL Home Grobogan - Paket WiFi Up To 1 Gbps",
+  title: "Promo XL Home Grobogan - Paket WiFi Cepat & Stabil",
   description:
-    "Daftar promo aktif XL Home WiFi tanpa kabel hingga 1 Gbps area Kabupaten Grobogan. Harga hemat, instalasi cepat, cek jangkauan gratis.",
+    "Daftar promo aktif XL Home WiFi tanpa kabel dengan internet cepat & stabil area Kabupaten Grobogan. Harga hemat, instalasi cepat, cek jangkauan gratis.",
   alternates: { canonical: "/promo" },
   openGraph: {
-    title: "Promo XL Home Grobogan - Paket WiFi Up To 1 Gbps",
+    title: "Promo XL Home Grobogan - Paket WiFi Cepat & Stabil",
     description:
-      "Promo aktif XL Home hingga 1 Gbps area Grobogan. Cek jangkauan gratis via WhatsApp.",
+      "Promo aktif XL Home area Grobogan dengan internet cepat & stabil. Cek jangkauan gratis via WhatsApp.",
     url: `${site.url.replace(/\/$/, "")}/promo`,
     siteName: site.name,
     locale: "id_ID",
@@ -30,7 +30,7 @@ export default async function PromoListPage() {
     <main className="mx-auto max-w-5xl px-4 py-10">
       <h1 className="text-3xl font-bold text-[#0054A6]">Promo XL Home Grobogan</h1>
       <p className="mt-2 max-w-2xl text-slate-600">
-        Pilihan paket WiFi tanpa kabel hingga 1 Gbps untuk area {site.area}. Promo dapat
+        Pilihan paket WiFi tanpa kabel dengan internet cepat &amp; stabil untuk area {site.area}. Promo dapat
         berubah sewaktu-waktu sesuai ketersediaan jaringan dan stok perangkat.
       </p>
 

@@ -10,12 +10,12 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Artikel & Info XL Home Grobogan",
   description:
-    "Kumpulan artikel dan informasi seputar pemasangan WiFi XL Home hingga 1 Gbps tanpa kabel di Kabupaten Grobogan.",
+    "Kumpulan artikel dan informasi seputar pemasangan WiFi XL Home tanpa kabel di Kabupaten Grobogan.",
   alternates: { canonical: "/artikel" },
   openGraph: {
     title: "Artikel & Info XL Home Grobogan",
     description:
-      "Edukasi dan info pemasangan XL Home hingga 1 Gbps area Grobogan.",
+      "Edukasi dan info pemasangan XL Home area Grobogan.",
     url: `${site.url.replace(/\/$/, "")}/artikel`,
     siteName: site.name,
     locale: "id_ID",
@@ -30,7 +30,7 @@ export default async function ArtikelListPage() {
     <main className="mx-auto max-w-4xl px-4 py-10">
       <h1 className="text-3xl font-bold text-[#0054A6]">Artikel &amp; Info</h1>
       <p className="mt-2 max-w-2xl text-slate-600">
-        Informasi dan panduan seputar pemasangan XL Home hingga 1 Gbps di area{" "}
+        Informasi dan panduan seputar pemasangan XL Home di area{" "}
         {site.area}.
       </p>
 

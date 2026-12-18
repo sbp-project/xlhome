@@ -11,14 +11,14 @@ export const revalidate = 300;
 const BASE = site.url.replace(/\/$/, "");
 
 export const metadata: Metadata = {
-  title: "XL Home Grobogan - WiFi Tanpa Kabel Up To 1 Gbps",
+  title: "XL Home Grobogan - Internet Rumah Cepat & Stabil",
   description:
-    "Pasang WiFi rumah tanpa kabel XL Home hingga 1 Gbps di Kabupaten Grobogan. Cek jangkauan gratis area Purwodadi, Gubug, Godong, Wirosari dan sekitarnya.",
+    "Pasang WiFi rumah tanpa kabel XL Home dengan internet cepat & stabil di Kabupaten Grobogan. Cek jangkauan gratis area Purwodadi, Gubug, Godong, Wirosari dan sekitarnya.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "XL Home Grobogan - WiFi Tanpa Kabel Up To 1 Gbps",
+    title: "XL Home Grobogan - Internet Rumah Cepat & Stabil",
     description:
-      "Internet rumah hingga 1 Gbps tanpa kabel optik untuk warga Kabupaten Grobogan. Cek jangkauan gratis via WhatsApp.",
+      "Internet rumah cepat & stabil tanpa kabel optik untuk warga Kabupaten Grobogan. Cek jangkauan gratis via WhatsApp.",
     url: BASE,
     siteName: site.name,
     locale: "id_ID",
@@ -35,7 +35,7 @@ const keunggulan = [
     ),
   },
   {
-    title: "Kecepatan Up To 1 Gbps",
+    title: "Kecepatan Up To 100 Mbps",
     desc: "Streaming, kerja remote, dan kelas online lancar.",
     icon: <path d="M4 12a8 8 0 0 1 16 0M8 12a4 4 0 0 1 8 0M12 16h.01" />,
   },
@@ -66,7 +66,7 @@ const faq = [
   },
   {
     q: "Apakah bisa untuk usaha atau kos?",
-    a: "Bisa. Kecepatan hingga 1 Gbps cukup untuk banyak perangkat sekaligus, cocok untuk rumah, kos, dan tempat usaha.",
+    a: "Bisa. Kecepatan up to 100 Mbps cukup untuk banyak perangkat sekaligus, cocok untuk rumah, kos, dan tempat usaha.",
   },
 ];
 
@@ -80,7 +80,7 @@ export default async function HomePage() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: site.name,
-    description: `Layanan pemasangan XL Home ${site.tagline} area ${site.area}.`,
+    description: `Layanan pemasangan XL Home untuk internet rumah cepat & stabil di area ${site.area}.`,
     url: BASE,
     telephone: `+${site.waNumber}`,
     areaServed: site.kecamatan.map((name) => ({
@@ -106,7 +106,7 @@ export default async function HomePage() {
             Area {site.area}
           </p>
           <h1 className="text-3xl font-bold leading-tight text-[#0054A6] sm:text-4xl">
-            WiFi Tanpa Kabel Up To 1 Gbps untuk Warga Kabupaten Grobogan
+            WiFi Tanpa Kabel, Internet Cepat &amp; Stabil untuk Warga Kabupaten Grobogan
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base text-slate-600 sm:text-lg">
             Pasang XL Home tanpa ribet tarik kabel optik. Cocok untuk rumah, kos,

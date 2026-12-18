@@ -30,7 +30,7 @@ const empty: FormState = {
   slug: "",
   subtitle: "",
   price_text: "",
-  speed_text: "Up To 1 Gbps",
+  speed_text: "Up To 100 Mbps",
   description: "",
   banner_url: "",
   valid_until: "",
@@ -179,7 +179,7 @@ export default function PromoForm({ id }: Props) {
               }));
             }}
             className={inputCls}
-            placeholder="Paket Hemat Up To 1 Gbps"
+            placeholder="Paket Hemat 100 Mbps"
           />
         </div>
 
@@ -191,7 +191,7 @@ export default function PromoForm({ id }: Props) {
             value={form.slug}
             onChange={(e) => update("slug", slugify(e.target.value))}
             className={inputCls}
-            placeholder="paket-hemat-up-to-1-gbps"
+            placeholder="paket-hemat-100-mbps"
           />
         </div>
 
@@ -235,7 +235,7 @@ export default function PromoForm({ id }: Props) {
             value={form.speed_text}
             onChange={(e) => update("speed_text", e.target.value)}
             className={inputCls}
-            placeholder="Up To 1 Gbps"
+            placeholder="Up To 100 Mbps"
           />
         </div>
 

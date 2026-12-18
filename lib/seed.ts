@@ -9,11 +9,11 @@ import type { Article, Promo } from "./types";
 export const seedPromos: Promo[] = [
   {
     id: "seed-promo-1",
-    title: "Paket Hemat Up To 1 Gbps",
+    title: "Paket Hemat 100 Mbps",
     slug: "paket-hemat-100-mbps",
     subtitle: "Promo pasang baru area Purwodadi & sekitarnya",
     price_text: "Rp 200.000-an/bulan",
-    speed_text: "Up To 1 Gbps",
+    speed_text: "Up To 100 Mbps",
     description:
       "Internet rumah tanpa kabel optik. Gratis biaya pasang untuk pendaftaran bulan ini. Cocok untuk streaming, WFH, dan sekolah online.",
     banner_url: null,
@@ -24,11 +24,11 @@ export const seedPromos: Promo[] = [
   },
   {
     id: "seed-promo-2",
-    title: "Paket Premium Up To 1 Gbps",
+    title: "Paket Premium 100 Mbps",
     slug: "paket-premium-100-mbps",
     subtitle: "Kecepatan stabil untuk usaha & CCTV",
     price_text: "Rp 240.000/bulan",
-    speed_text: "Up To 1 Gbps",
+    speed_text: "Up To 100 Mbps",
     description:
       "Paket dengan prioritas instalasi dan dukungan untuk kebutuhan usaha, kos, serta pemasangan CCTV online.",
     banner_url: null,
@@ -45,7 +45,7 @@ export const seedArticles: Article[] = [
     title: "Cara Pasang WiFi Tanpa Kabel XL Home di Purwodadi",
     slug: "cara-pasang-wifi-tanpa-kabel-purwodadi",
     excerpt:
-      "Panduan lengkap alur pemasangan XL Home hingga 1 Gbps tanpa kabel optik untuk warga Purwodadi, Grobogan.",
+      "Panduan lengkap alur pemasangan XL Home tanpa kabel optik untuk warga Purwodadi, Grobogan.",
     content: `## Apa itu XL Home?
 
 XL Home adalah layanan internet rumah dari XL yang hadir tanpa perlu menarik kabel optik panjang ke dalam rumah. Cukup cek jangkauan, lalu tim akan melakukan instalasi perangkat.
@@ -67,7 +67,7 @@ Untuk warga **Purwodadi, Gubug, Godong, dan Wirosari**, silakan hubungi Brian un
     thumbnail_url: null,
     meta_title: "Cara Pasang WiFi Tanpa Kabel XL Home di Purwodadi | Grobogan",
     meta_description:
-      "Panduan alur dan syarat pemasangan XL Home hingga 1 Gbps tanpa kabel di Purwodadi, Grobogan. Cek jangkauan gratis via WhatsApp.",
+      "Panduan alur dan syarat pemasangan XL Home tanpa kabel di Purwodadi, Grobogan. Cek jangkauan gratis via WhatsApp.",
     is_published: true,
     published_at: "2026-01-03T00:00:00.000Z",
     created_at: "2026-01-03T00:00:00.000Z",
@@ -75,13 +75,13 @@ Untuk warga **Purwodadi, Gubug, Godong, dan Wirosari**, silakan hubungi Brian un
   },
   {
     id: "seed-artikel-2",
-    title: "Rekomendasi Paket Internet Rumah Up To 1 Gbps di Grobogan",
+    title: "Rekomendasi Paket Internet Rumah Cepat & Stabil di Grobogan",
     slug: "rekomendasi-paket-internet-rumah-100-mbps-grobogan",
     excerpt:
-      "Bingung memilih paket internet rumah di Grobogan? Ini pertimbangan kecepatan hingga 1 Gbps untuk keluarga dan usaha.",
-    content: `## Mengapa Up To 1 Gbps?
+      "Bingung memilih paket internet rumah di Grobogan? Ini pertimbangan kecepatan up to 100 Mbps untuk keluarga dan usaha.",
+    content: `## Mengapa Pilih Internet Cepat & Stabil?
 
-Kecepatan hingga 1 Gbps sudah lebih dari cukup untuk:
+Kecepatan up to 100 Mbps sudah lebih dari cukup untuk:
 
 - Streaming Netflix/YouTube di beberapa perangkat sekaligus
 - Meeting online (Zoom/Google Meet) tanpa lag
@@ -94,9 +94,9 @@ Sesuaikan paket dengan jumlah penghuni rumah dan jenis aktivitas. Untuk usaha ke
 
 Hubungi Brian untuk rekomendasi paket sesuai kebutuhan Anda di area Grobogan.`,
     thumbnail_url: null,
-    meta_title: "Rekomendasi Paket Internet Rumah Up To 1 Gbps di Grobogan",
+    meta_title: "Rekomendasi Paket Internet Rumah Cepat & Stabil di Grobogan",
     meta_description:
-      "Pertimbangan memilih paket internet rumah hingga 1 Gbps di Grobogan untuk keluarga, kos, dan usaha. Konsultasi gratis via WhatsApp.",
+      "Pertimbangan memilih paket internet rumah cepat & stabil di Grobogan untuk keluarga, kos, dan usaha. Konsultasi gratis via WhatsApp.",
     is_published: true,
     published_at: "2026-01-04T00:00:00.000Z",
     created_at: "2026-01-04T00:00:00.000Z",
