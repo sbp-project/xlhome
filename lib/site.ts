@@ -3,7 +3,7 @@ export const site = {
   tagline: "Internet Cepat & Stabil",
   aeName: "Brian",
   waNumber: process.env.NEXT_PUBLIC_WA_NUMBER ?? "6281958776701",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://xlhomepurwodadi.biz.id",
   area: "Kabupaten Grobogan",
   kecamatan: [
     "Purwodadi",
