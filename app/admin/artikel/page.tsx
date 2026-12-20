@@ -6,6 +6,7 @@ import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 import { seedArticles } from "@/lib/seed";
 import { formatDateID } from "@/lib/format";
+import { revalidatePaths } from "@/lib/revalidate";
 import type { Article } from "@/lib/types";
 
 export default function AdminArtikelPage() {
@@ -44,6 +45,12 @@ export default function AdminArtikelPage() {
           : null,
       })
       .eq("id", article.id);
+    await revalidatePaths([
+      "/",
+      "/artikel",
+      `/artikel/${article.slug}`,
+      "/sitemap.xml",
+    ]);
     load();
   }
 
@@ -52,6 +59,12 @@ export default function AdminArtikelPage() {
     if (!window.confirm(`Hapus artikel "${article.title}"?`)) return;
     const supabase = createSupabaseBrowser();
     await supabase.from("articles").delete().eq("id", article.id);
+    await revalidatePaths([
+      "/",
+      "/artikel",
+      `/artikel/${article.slug}`,
+      "/sitemap.xml",
+    ]);
     load();
   }
 

@@ -136,7 +136,7 @@ export default function PromoForm({ id }: Props) {
       setError(error.message);
       return;
     }
-    await revalidatePaths(["/", "/promo", `/promo/${payload.slug}`]);
+    await revalidatePaths(["/", "/promo", `/promo/${payload.slug}`, "/sitemap.xml"]);
     router.push("/admin/promo");
     router.refresh();
   }

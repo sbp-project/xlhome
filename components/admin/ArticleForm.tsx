@@ -132,7 +132,7 @@ export default function ArticleForm({ id }: Props) {
       setError(error.message);
       return;
     }
-    await revalidatePaths(["/", "/artikel", `/artikel/${payload.slug}`]);
+    await revalidatePaths(["/", "/artikel", `/artikel/${payload.slug}`, "/sitemap.xml"]);
     router.push("/admin/artikel");
     router.refresh();
   }

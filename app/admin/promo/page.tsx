@@ -6,6 +6,7 @@ import { createSupabaseBrowser } from "@/lib/supabase/client";
 import { supabaseConfigured } from "@/lib/env";
 import { seedPromos } from "@/lib/seed";
 import { formatDateID, formatPrice } from "@/lib/format";
+import { revalidatePaths } from "@/lib/revalidate";
 import type { Promo } from "@/lib/types";
 
 export default function AdminPromoPage() {
@@ -38,6 +39,12 @@ export default function AdminPromoPage() {
       .from("promos")
       .update({ is_active: !promo.is_active })
       .eq("id", promo.id);
+    await revalidatePaths([
+      "/",
+      "/promo",
+      `/promo/${promo.slug}`,
+      "/sitemap.xml",
+    ]);
     load();
   }
 
@@ -46,6 +53,12 @@ export default function AdminPromoPage() {
     if (!window.confirm(`Hapus promo "${promo.title}"?`)) return;
     const supabase = createSupabaseBrowser();
     await supabase.from("promos").delete().eq("id", promo.id);
+    await revalidatePaths([
+      "/",
+      "/promo",
+      `/promo/${promo.slug}`,
+      "/sitemap.xml",
+    ]);
     load();
   }
 
